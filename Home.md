@@ -8,4 +8,4 @@ In de schets zijn enkele selectoren en properties te zien.
 
 Voor het maken van mijn visitekaartje is het nodig dat ik gebruik maak van de <div> selector en de <p>. Ik gebruik nog wat andere, maar dit zijn de belangrijkste. 
 
-De `'<div>'` selector gebruik ik onder andere voor het samenstellen van divisions om zo mijn schets tot realiteit te toveren. 
+De `<div>` selector gebruik ik onder andere voor het samenstellen van divisions om zo mijn schets tot realiteit te toveren. 
