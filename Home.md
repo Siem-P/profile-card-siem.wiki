@@ -1,7 +1,8 @@
 Welkom bij de wiki van mij!
 
 Dit is de breakdownschets van mijn visitekaartje.
-![Breakdownschets 06-09](https://user-images.githubusercontent.com/64197688/188668103-f976ded8-11f7-46d0-a6c6-cdb4efb865d6.png)
+![Breakdownschets 06-09](https://user-images.githubusercontent.com/64197688/188671725-8b0413b5-5769-437c-98be-dc6558ff0fc2.png)
+
 
 In de schets zijn enkele selectoren en properties te zien.
 
