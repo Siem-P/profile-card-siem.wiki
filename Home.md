@@ -40,11 +40,7 @@ Het testen is op meerdere manieren gebeurd. In eerste instantie werd dat tijdens
 
 
 
-
-
-
-
-
+# Breakdownschets
 
 Dit is de breakdownschets van mijn visitekaartje.
 
