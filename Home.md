@@ -22,11 +22,15 @@ Bij het ontwerpen zat ik te veel na te denken over hoe mijn visitekaartje eruit 
 ![definitieve-schets-visitekaartje](https://user-images.githubusercontent.com/64197688/189326721-50d0cee3-9703-4d6f-85d8-a4734b1fa0a8.png)
 
 ## Realiseren
+De realisatie begon met het forken van de opdracht your-profile-card. Gauw heb ik eigenlijk alle html informatie verwijderd, waardoor ik met mijn eigen ontwerp aan de slag kon gaan. Door naar mijn ontwerpen te kijken kreeg ik wel een idee van hoe mijn HTML structuur eruit moest zien. Eerst heb ik gebruik gemaakt van felle kleuren zodat ik kon zien waar en met welke bouwblokken ik bezig was. 
+
+Ik heb veel gebruikt gemaakt van `div` en `classes` om specifiek de bouwblokken te stylen.
 
 ## Intergreren
+De intergratie van mijn visitekaartje was iets nieuws voor mij, hoewel dit vrij gemakkelijk verliep. Als eerst is het belangrijk om de laatste versie naar Git te pushen, vervolgens met GitHub pages een page aanmaken en een custom URL aanmaken. De rest deed GitHub voor mij. Na dit proces kan iedereen mijn laatste versie van het visitekaartje zien.
 
 ## Testen
-
+Het testen is op meerdere manieren gebeurd. In eerste instantie werd dat tijdens het bouwen van de website. Als tweede manier probeerde ik mijn website op andere devices te openen. Ook heb ik Tristan als testpersoon gebruikt en feedback gekregen waar nodig was 💯. 
 
 
 
