@@ -19,6 +19,7 @@ Bij het ontwerpen zat ik te veel na te denken over hoe mijn visitekaartje eruit 
 
 **Na nog meer verder denken en ontwerpen ben ik bij een definitievere schets gekomen voor mijn visitekaartje.**
 
+### Definitieve schets:
 ![definitieve-schets-visitekaartje](https://user-images.githubusercontent.com/64197688/189326721-50d0cee3-9703-4d6f-85d8-a4734b1fa0a8.png)
 
 ## Realiseren
