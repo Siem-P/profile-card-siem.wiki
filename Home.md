@@ -33,3 +33,5 @@ De intergratie van mijn visitekaartje was iets nieuws voor mij, hoewel dit vrij 
 ## Testen
 Het testen is op meerdere manieren gebeurd. In eerste instantie werd dat tijdens het bouwen van de website. Als tweede manier probeerde ik mijn website op andere devices te openen. Ook heb ik Tristan als testpersoon gebruikt en feedback gekregen waar nodig was 💯. 
 
+Live visitekaartje -> http://siem.student.fdnd.nl/
+
