@@ -9,6 +9,24 @@ Hieronder wordt de task your-profile-card beschreven aan de hand van de **Develo
 ## Analyse
 De taak is om een visitekaartje te maken met behulp van HTML, CSS en JavaScript. Dit visitekaartje moet over jou gaan. Het kan persoonlijke informatie bevatten en kernmerken zijn aan de persoon. Bij deze taak verwacht ik geen soepel lopend proces, maar omdat ik al kennis heb met de bovenstaande technieken wordt de opdracht iets eenvoudiger. Ik moet veel opnieuw proberen en leren, dus ik zie dit ook als een opfris taak.
 
+### Breakdownschets
+
+Dit is de breakdownschets van mijn visitekaartje.
+
+![Breakdownschets 06-09](https://user-images.githubusercontent.com/64197688/188671725-8b0413b5-5769-437c-98be-dc6558ff0fc2.png)
+
+
+In de schets zijn enkele selectoren en properties te zien.
+
+Voor het maken van mijn visitekaartje is het nodig dat ik gebruik maak van de `<div>` selector en de `<p>`. Ik gebruik nog wat andere, maar dit zijn de belangrijkste. 
+
+De `<div>` selector gebruik ik onder andere voor het samenstellen van divisions om zo mijn schets tot realiteit te toveren. Met een beetje duwen en trekken kan ik met enkele `<div>`'s een tv-scherm en speakers in elkaar zetten. Verder gebruik ik `<p>` selector om paragrafen te creëren die ik weer netjes vormgeef met CSS. 
+
+Voor het stylen van de profielfoto gebruik ik;
+`img:hover {
+     scale: 1.5;
+}`. Dit houdt in dat wanneer iemand over de profielfoto hovered, de foto zich met 1.5x vergroot. Ook maak ik gebruik van een `box-shadow` om schaduw te creëren. In dit geval kies ik ervoor om een beetje schaduw aan de onderzijde van de foto te plaatsen.
+
 ## Ontwerpen
 Bij het ontwerpen zat ik te veel na te denken over hoe mijn visitekaartje eruit moest komen te zien. Uiteindelijk ben ik voor kenmerkende dingen aan mijzelf gaan denken. Daar heb ik het idee voor mijn visitekaartje voor bedacht.
 
