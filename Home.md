@@ -12,12 +12,12 @@ De taak is om een visitekaartje te maken met behulp van HTML, CSS en JavaScript.
 ## Ontwerpen
 Bij het ontwerpen zat ik te veel na te denken over hoe mijn visitekaartje eruit moest komen te zien. Uiteindelijk ben ik voor kenmerkende dingen aan mijzelf gaan denken. Daar heb ik het idee voor mijn visitekaartje voor bedacht.
 
-### Mijn eerste idee zag er als volgt uit:
+### Mijn eerste idee:
 
 ![visitekaartje-schets-1](https://user-images.githubusercontent.com/64197688/189327533-d111cd26-c413-46f7-a334-5e70716f6c35.png)
 
 
-### Na nog meer verder denken en ontwerpen ben ik bij een definitievere schets gekomen voor mijn visitekaartje.
+**Na nog meer verder denken en ontwerpen ben ik bij een definitievere schets gekomen voor mijn visitekaartje.**
 
 ![definitieve-schets-visitekaartje](https://user-images.githubusercontent.com/64197688/189326721-50d0cee3-9703-4d6f-85d8-a4734b1fa0a8.png)
 
