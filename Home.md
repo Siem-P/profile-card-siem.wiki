@@ -1,4 +1,4 @@
-# Welkom bij de wiki van Siem!
+# Visitekaartje van Siem
 
 ## Beschrijving
 In deze wiki ben ik aan de gang gegaan met meerdere taken en subtaken, waaronder het visitekaartje.
